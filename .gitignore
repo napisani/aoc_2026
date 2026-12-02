@@ -1,0 +1,16 @@
+# Puzzle inputs: AoC asks that they not be redistributed
+data/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+# Local env and editor/OS files
+.env
+.DS_Store
+*.swp

@@ -1,0 +1,6 @@
+[tools]
+node = "24"
+python = "3.12"
+oxlint = "1.96.0"
+"npm:oxfmt" = "0.81.0"
+ruff = "0.17.6"
